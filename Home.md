@@ -1,6 +1,7 @@
 
 [[_TOC_]]
 
+
 #DOCUMENTO OFICIAL – RELATÓRIO DE CONSULTORIA ORGANIZACIONAL 
 
 Kammer Konstrutora – Contrato SANEPAR 
@@ -118,7 +119,7 @@ Define quem é: 
 
 *   Informado 
 
-**COMO LER O CAPÍTULO 4 (GUIA DE INTERPRETAÇÃO)**
+##COMO LER O CAPÍTULO 4 (GUIA DE INTERPRETAÇÃO)**
 ================================================
 
 Este guia deve ser lido antes de interpretar os capítulos por pessoa ou setor.
@@ -126,7 +127,7 @@ A seguir estão as regras de leitura:
 
 * * *
 
-**4.1 – O que a pessoa declarou (5W2H original)**
+###4.1 – O que a pessoa declarou (5W2H original)**
 ---------------------------------------------------
 
 É exatamente o que o colaborador disse que faz no dia a dia.  
@@ -136,7 +137,7 @@ Uso exclusivo para mostrar a realidade atual.
 
 * * *
 
-**4.2 – Atividades ALINHADAS**
+###4.2 – Atividades ALINHADAS**
 --------------------------------
 
 São tarefas que pertencem ao cargo segundo:
@@ -152,7 +153,7 @@ São tarefas que pertencem ao cargo segundo:
 
 * * *
 
-**4.3 – Limites da função (O que NÃO pertence ao setor)**
+###4.3 – Limites da função (O que NÃO pertence ao setor)**
 -----------------------------------------------------------
 
 _(SEÇÃO MAIS IMPORTANTE DO CAPÍTULO)_
@@ -182,7 +183,7 @@ Isso define **claramente** quem deve assumir cada responsabilidade.
 
 * * *
 
-**4.4 – Diagnóstico da Consultoria**
+###4.4 – Diagnóstico da Consultoria**
 --------------------------------------
 
 Aqui descrevemos:
@@ -198,7 +199,7 @@ Aqui descrevemos:
 
 * * *
 
-**4.5 – Função Final Recomendada**
+###4.5 – Função Final Recomendada**
 ------------------------------------
 
 É o que a pessoa **deve fazer** oficialmente daqui para frente.
@@ -216,7 +217,7 @@ Essa seção cria:
 
 * * *
 
-**4.6 – Riscos caso permaneça como está**
+###4.6 – Riscos caso permaneça como está**
 -------------------------------------------
 
 Demonstra de forma clara:
