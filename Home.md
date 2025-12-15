@@ -1,6 +1,7 @@
 
+[[_TOC_]]
 
-#DOCUMENTO OFICIAL – RELATÓRIO DE CONSULTORIA ORGANIZACIONAL
+#DOCUMENTO OFICIAL – RELATÓRIO DE CONSULTORIA ORGANIZACIONAL 
 
 Kammer Konstrutora – Contrato SANEPAR 
 
@@ -117,7 +118,7 @@ Define quem é: 
 
 *   Informado 
 
-##COMO LER O CAPÍTULO 4 (GUIA DE INTERPRETAÇÃO)
+**COMO LER O CAPÍTULO 4 (GUIA DE INTERPRETAÇÃO)**
 ================================================
 
 Este guia deve ser lido antes de interpretar os capítulos por pessoa ou setor.
@@ -125,7 +126,7 @@ A seguir estão as regras de leitura:
 
 * * *
 
-###4.1 – O que a pessoa declarou (5W2H original)
+**4.1 – O que a pessoa declarou (5W2H original)**
 ---------------------------------------------------
 
 É exatamente o que o colaborador disse que faz no dia a dia.  
@@ -135,7 +136,7 @@ Uso exclusivo para mostrar a realidade atual.
 
 * * *
 
-###4.2 – Atividades ALINHADAS
+**4.2 – Atividades ALINHADAS**
 --------------------------------
 
 São tarefas que pertencem ao cargo segundo:
@@ -151,7 +152,7 @@ São tarefas que pertencem ao cargo segundo:
 
 * * *
 
-###4.3 – Limites da função (O que NÃO pertence ao setor)
+**4.3 – Limites da função (O que NÃO pertence ao setor)**
 -----------------------------------------------------------
 
 _(SEÇÃO MAIS IMPORTANTE DO CAPÍTULO)_
@@ -179,8 +180,9 @@ Os itens vêm acompanhados do setor correto entre parênteses:
 
 Isso define **claramente** quem deve assumir cada responsabilidade.
 
+* * *
 
-###4.4 – Diagnóstico da Consultoria
+**4.4 – Diagnóstico da Consultoria**
 --------------------------------------
 
 Aqui descrevemos:
@@ -196,7 +198,7 @@ Aqui descrevemos:
 
 * * *
 
-###4.5 – Função Final Recomendada**
+**4.5 – Função Final Recomendada**
 ------------------------------------
 
 É o que a pessoa **deve fazer** oficialmente daqui para frente.
@@ -214,7 +216,7 @@ Essa seção cria:
 
 * * *
 
-###4.6 – Riscos caso permaneça como está**
+**4.6 – Riscos caso permaneça como está**
 -------------------------------------------
 
 Demonstra de forma clara:
@@ -251,6 +253,7 @@ Setor dividido em três monitores técnicos: Água, Esgoto e Calçadas.
 
 Todos os monitores têm a mesma estrutura de responsabilidades, variando apenas o foco técnico. 
 
+---------------------------------------------------
 ### 4.1 – RENAN (Monitor de Água) 
 
 1. O que RENAN declarou que faz (5W2H original) 
@@ -385,7 +388,17 @@ D) Comunicação Técnica 
 
 E) Apoio Logístico EXCEPCIONAL (casos especiais permitidos) 
 
-Os monitores PODEM levar materiais APENAS quando forem: ✔ máquinas pesadas ✔ equipamentos grandes ✔ ferramentas quebradas que precisam ser substituídas ✔ itens que não cabem no carro das equipes ✔ equipamentos críticos que impedem continuação do serviço 
+Os monitores PODEM levar materiais APENAS quando forem: 
+
+✔ máquinas pesadas 
+
+✔ equipamentos grandes
+
+✔ ferramentas quebradas que precisam ser substituídas 
+
+✔ itens que não cabem no carro das equipes 
+
+✔ equipamentos críticos que impedem continuação do serviço 
 
 ⚠️ Não é permitido levar material padrão de rotina. 
 
@@ -408,7 +421,7 @@ Os monitores PODEM levar materiais APENAS quando forem: ✔ máquinas 
 
 *   A operação fica desorganizada 
     
-
+---------------------------------------------------
 ### 4.2 – LAÉRCIO (Monitor de Esgoto) 
 
 1. O que LAÉRCIO declarou que faz (5W2H original) 
@@ -520,7 +533,7 @@ E) Apoio Logístico Especial (permitido): 
 
 *   Crescem glosas e retrabalho 
     
-
+---------------------------------------------------
 ### 4.3 – CLAYTON (Monitor de Calçadas / Recomposição) 
 
 1. O que CLAYTON declarou que faz (5W2H original) 
@@ -628,7 +641,7 @@ D) Apoio Logístico Especial (permitido) 
 
 *   SANEPAR intensifica fiscalização 
     
-
+---------------------------------------------------
 ### 4.4 – PROGRAMAÇÃO (JAIR) 
 
 A Programação é um dos setores mais críticos da operação. É ela que recebe as ordens da SANEPAR, organiza a roteirização, distribui tarefas entre equipes e evita multas contratuais por atraso ou execução incorreta. 
@@ -822,7 +835,7 @@ Cargo: Programador Operacional – Contrato SANEPAR 
 
 *   SLA SANEPAR é comprometido 
     
-
+---------------------------------------------------
 ###4.5 - ALMOXARIFADO (Betânia) 
 
 Setor essencial para a precisão dos materiais, organização das equipes e rastreabilidade de estoque. 
@@ -1063,11 +1076,6 @@ C) Processos Administrativos 
 *   Notificação de divergências às equipes via monitores 
     
 
-D) Apoio Especial (quando necessário) 
-
-✔ Materiais grandes ou pesados ✔ Itens que não cabem no carro das equipes ✔ Ferramentas para troca urgente ✔ Operações que exigem dupla movimentação 
-
-⚠️ Esse apoio NÃO PODE virar rotina. 
 
 E) O que NÃO pertence ao setor 
 
@@ -1105,7 +1113,7 @@ E) O que NÃO pertence ao setor 
 
 *   Falhas de reposição impactando o contrato 
     
-
+---------------------------------------------------
 ###4.6 – SEGURANÇA DO TRABALHO (Melisa) 
 
 Setor responsável pela garantia das normas de Segurança, padronização de EPIs, EPCs, treinamentos, conformidade com MOS e prevenção de acidentes. 
@@ -1333,7 +1341,7 @@ G) O que NÃO pertence ao setor 
     
 
 *   Atraso na avaliação de riscos 
-
+---------------------------------------------------
 ###4.7 – FROTA (Janaína) 
 
 Setor responsável pela gestão de veículos, máquinas e pelo suporte à operação com manutenção preventiva e corretiva. 
@@ -1547,7 +1555,7 @@ E) O que NÃO pertence ao setor 
 *   Dependência total de uma única pessoa
     
 
-   
+---------------------------------------------------  
 
 ###4.8 – TECNOLOGIA DA INFORMAÇÃO (Rafael) 
 
@@ -1801,7 +1809,7 @@ F) O que NÃO pertence ao setor 
     
 
 *   Rafael sobrecarregado e desmotivado 
-    
+---------------------------------------------------    
 
 ###**4.9 – RECURSOS HUMANOS (Manuelle)**
 
@@ -2019,7 +2027,7 @@ O RH precisa assumir isso, pois:
 *   Sobrecarga do setor por demandas que não são dele
     
 *   Risco trabalhista elevado
-
+---------------------------------------------------
 ###4.10 – MANUTENÇÃO (Paulo) 
 
 Setor recém-criado, responsável por logística operacional, manutenção de ferramentas, apoio à frota e suporte técnico básico às equipes. 
@@ -2295,7 +2303,7 @@ O setor de Manutenção passa a ser responsável por:
     
 
 *   Papel da manutenção deixa de existir 
-
+---------------------------------------------------
 ###4.11 – SUPERVISÃO GERAL (Chalana)
     
 Setor responsável pela coordenação de toda a operação, garantindo execução dentro do prazo contratual, alinhamento entre setores, disciplina organizacional e qualidade final dos serviços prestados à SANEPAR. 
@@ -2583,7 +2591,7 @@ G) O que NÃO pertence à supervisão 
 *   Crescente desgaste emocional e físico 
 
 
-
+---------------------------------------------------
 ###4.12 – ENGENHARIA (Felipe) 
 
 Setor responsável por garantir a conformidade técnica, analítica e documental das obras, projetos e procedimentos do contrato SANEPAR. 
@@ -2858,6 +2866,7 @@ E) O que NÃO pertence ao setor 
 
 Este capítulo consolida todas as responsabilidades finais de cada setor e pessoa, após análise de desvios e reorganização proposta pela consultoria. 
 
+---------------------------------------------------
 ###5.1 – PROGRAMACÃO (Jair) 
 
 ✔ Responsabilidades Finais 
@@ -2909,7 +2918,7 @@ Este capítulo consolida todas as responsabilidades finais de cada seto
 
 *   Corrigir lançamentos operacionais (Monitores / TI). 
     
-
+---------------------------------------------------
 ###5.2 – MONITORES DE CAMPO (Renan / Laércio / Clayton) 
 
 ✔ Responsabilidades Finais 
@@ -2965,7 +2974,7 @@ Este capítulo consolida todas as responsabilidades finais de cada seto
 
 *   Tratar ouvidorias graves (Supervisão). 
     
-
+---------------------------------------------------
 ###5.3 – ALMOXARIFADO (Betânia) 
 
 ✔ Responsabilidades Finais 
@@ -2976,7 +2985,7 @@ Este capítulo consolida todas as responsabilidades finais de cada seto
 *   Reposição diária de bolsas de equipes. 
     
 
-*   Entrega e troca de ferramentas. 
+*   Entrega e troca de ferramentas em conjunto com setor Manutenção. 
     
 
 *   Entrega de EPIs em conjunto com Segurança. 
@@ -3017,7 +3026,7 @@ Este capítulo consolida todas as responsabilidades finais de cada seto
 
 *   Resolver falhas de lançamento (Monitores). 
     
-
+---------------------------------------------------
 ###5.4 – FROTA (Janaína) 
 
 ✔ Responsabilidades Finais 
@@ -3060,7 +3069,7 @@ Este capítulo consolida todas as responsabilidades finais de cada seto
 
 *   Apoio de campo (Monitores). 
     
-
+---------------------------------------------------
 ###5.5 – SEGURANÇA DO TRABALHO (Melisa) 
 
 ✔ Responsabilidades Finais 
@@ -3103,7 +3112,7 @@ Este capítulo consolida todas as responsabilidades finais de cada seto
 
 *   Resolver problemas operacionais (Monitores). 
     
-
+---------------------------------------------------
 ###5.6 – ENGENHARIA (Felipe) 
 
 ✔ Responsabilidades Finais 
@@ -3146,7 +3155,7 @@ Este capítulo consolida todas as responsabilidades finais de cada seto
 
 *   Acompanhamento de serviços simples. 
     
-
+---------------------------------------------------
 ###5.7 – TI (Rafael) 
 
 ✔ Responsabilidades Finais 
@@ -3189,7 +3198,7 @@ Este capítulo consolida todas as responsabilidades finais de cada seto
 
 *   Analisar causa de glosas (Monitores / Engenharia). 
     
-
+---------------------------------------------------
 ###5.8 – RH (Manuelle) 
 
 ✔ Responsabilidades Finais 
@@ -3234,7 +3243,7 @@ Este capítulo consolida todas as responsabilidades finais de cada seto
 
 *   Resolver problemas operacionais. 
     
-
+---------------------------------------------------
 ###5.9 – MANUTENÇÃO (Paulo) 
 
 ✔ Responsabilidades Finais 
@@ -3278,7 +3287,7 @@ Este capítulo consolida todas as responsabilidades finais de cada seto
 
 *   Resolver baixa de material ou frota. 
     
-
+---------------------------------------------------
 ###5.10 – SUPERVISÃO GERAL (Chalana) 
 
 ✔ Responsabilidades Finais 
